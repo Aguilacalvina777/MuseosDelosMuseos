@@ -37,5 +37,5 @@ cd backend-springboot && gradlew.bat test
 ```bash
 gradlew.bat assembleRelease
 ```
-El APK firmado se genera en `app/build/outputs/apk/release/app-release.apk` (firmado con `app/museo-release.jks`).
+
 
