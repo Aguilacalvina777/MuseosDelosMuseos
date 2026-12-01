@@ -1,0 +1,36 @@
+# Gradle & Build
+.gradle/
+build/
+**/build/
+gradle/dists/
+gradle/wrapper/*.zip
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Local & Keystore secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Kotlin
+*.class
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+backend-springboot/.gradle/
+backend-springboot/build/
