@@ -110,6 +110,9 @@ en trello se encuentra la captura de nuestra apk firmada
 cd D:\MuseoDeLosMuseos 
 $env:JAVA_HOME = "C:\Program Files\Java\jdk-21" 
  .\gradlew.bat testDebugUnitTest 
+
+ <img width="937" height="470" alt="image" src="https://github.com/user-attachments/assets/9444038f-b0c2-452e-bd70-be59cc78b0c1" />
+
  .\gradlew.bat jacocoTestReport 
  ```
 
