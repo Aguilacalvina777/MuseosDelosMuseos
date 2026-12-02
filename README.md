@@ -33,8 +33,6 @@ gradlew.bat testDebugUnitTest
 cd backend-springboot && gradlew.bat test
 ```
 
-### 3. APK Firmado en Modo Release
-```bash
 gradlew.bat assembleRelease
 ```
 
