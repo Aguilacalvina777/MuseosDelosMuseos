@@ -1,6 +1,6 @@
 ## 🏛️ Sistema Integral de Gestión de Museo — Microservicios & App Android
 
-Backend distribuido desarrollado en **Spring Boot (Java 21)** bajo una arquitectura de microservicios con **PostgreSQL en Docker**, orquestado por **Netflix Eureka** y **API Gateway**, integrado con una aplicación móvil nativa en **Android**.
+Backend distribuido desarrollado en **Spring Boot (Java 21)** bajo una arquitectura de microservicios con **PostgreSQL en Docker**, orquestado por **Eureka** y **API Gateway**, integrado con una aplicación móvil nativa en **Android**.
 
 ---
 
@@ -9,7 +9,7 @@ Backend distribuido desarrollado en **Spring Boot (Java 21)** bajo una arquitect
 | Campo | Detalle |
 | :--- | :--- |
 | **Nombre del Proyecto** | Sistema Integral de Gestión de Museo (Backend Microservicios & App Android) |
-| **Integrantes del Equipo** | • Vicente Colina<br>• Benjamín Salinas<br>• Simón Rutherford |
+| **Integrantes del Equipo** | • Vicente Colina• Benjamín Salinas• Simón Rutherford |
 | **Sección** | `003D` |
 | **Repositorio GitHub** | `https://github.com/Aguilacalvina777/MuseosDelosMuseos`front end ` https://github.com/Aguilacalvina777/backend-springboot ` backend|
 | **Stack Tecnológico** | Java 21, Spring Boot 3.4, Gradle Multimódulo, Netflix Eureka, Spring Cloud Gateway, PostgreSQL (Docker), Swagger UI, Android SDK (ADB) |
