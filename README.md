@@ -103,3 +103,14 @@ docker-compose stop
 ```
 Enlace de Trello: https://trello.com/b/2ypMRdnN
 en trello se encuentra la captura de nuestra apk firmada 
+
+### Ejecutar pruebas unitarias
+**Las pruebas unitarias actuales están en MuseoTest. Para ejecutarlas y generar el reporte HTML de cobertura**
+```
+cd D:\MuseoDeLosMuseos 
+$env:JAVA_HOME = "C:\Program Files\Java\jdk-21" 
+ .\gradlew.bat testDebugUnitTest 
+ .\gradlew.bat jacocoTestReport 
+ ```
+
+**El reporte HTML se genera en index.html.**
