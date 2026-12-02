@@ -33,7 +33,3 @@ gradlew.bat testDebugUnitTest
 cd backend-springboot && gradlew.bat test
 ```
 
-gradlew.bat assembleRelease
-```
-
-
