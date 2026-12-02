@@ -34,3 +34,9 @@ captures/
 Thumbs.db
 backend-springboot/.gradle/
 backend-springboot/build/
+
+gradle/dists/
+gradle/wrapper/*.zip
+
+gradle/dists/
+gradle/wrapper/*.zip
